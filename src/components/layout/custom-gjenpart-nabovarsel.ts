@@ -139,38 +139,12 @@ const defaultResourceBindings = {
     eier: {
         title: "resource.eierFesterAvNaboeiendom.title"
     },
-    eierNavn: {
-        title: "resource.navn.title",
-        emptyFieldText: "resource.emptyFieldText.default"
-    },
-    eierTelefonnummer: {
-        title: "resource.telefonnummer.title",
-        emptyFieldText: "resource.emptyFieldText.default"
-    },
-    eierEpost: {
-        title: "resource.epostadresse.title",
-        emptyFieldText: "resource.emptyFieldText.default"
-    },
-    eierAdresse: {
-        title: "resource.adresse.title"
-    },
-    responsNabovarselSendtVia: {
-        title: "resource.respons.nabovarselSendtVia.title",
-        emptyFieldText: "resource.emptyFieldText.default"
-    },
     responsNabovarselSendt: {
         title: "resource.respons.nabovarselSendt.title",
         emptyFieldText: "resource.emptyFieldText.default"
     },
     responsErMerknadEllerSamtykkeMottatt: {
-        title: "resource.status.title",
-        falseText: "resource.respons.erMerknadEllerSamtykkeMottatt.falseText"
-    },
-    responsErMerknadMottatt: {
-        trueText: "resource.respons.erMerknadMottatt.trueText"
-    },
-    responsErSamtykkeMottatt: {
-        trueText: "resource.respons.erSamtykkeMottatt.trueText"
+        title: "resource.status.title"
     },
     responsMerknadMottattDato: {
         title: "resource.respons.merknadMottattDato.title"

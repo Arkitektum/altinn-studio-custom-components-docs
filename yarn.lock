@@ -12,13 +12,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@arkitektum/altinn-studio-custom-components@npm:^17.13.0":
-  version: 17.13.0
-  resolution: "@arkitektum/altinn-studio-custom-components@npm:17.13.0"
+"@arkitektum/altinn-studio-custom-components@npm:^17.14.0":
+  version: 17.14.0
+  resolution: "@arkitektum/altinn-studio-custom-components@npm:17.14.0"
   dependencies:
     "@arkitektum/altinn-studio-custom-components-utils": "npm:^2.1.1"
     "@arkitektum/client-logger": "npm:^1.2.2"
-  checksum: 10c0/3f0a218e9b6ce209579376a6da917acfc392f1a1ea2efdbcf5c84f5ea4437c7cbae86f95d9bdc51f88005bde06dcd8f11231d3c070fc18b074d6626fff1e741f
+  checksum: 10c0/7d0bcecdaa73a9bb9091c1f37077d3cc04cd17efc355db0207591b55094d05574b35cd8cd3cfbbb7a96bdebba64c9a25d4417dee899ab533ba82de9cb9473677
   languageName: node
   linkType: hard
 
@@ -3754,7 +3754,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "altinn-studio-custom-components-docs@workspace:."
   dependencies:
-    "@arkitektum/altinn-studio-custom-components": "npm:^17.13.0"
+    "@arkitektum/altinn-studio-custom-components": "npm:^17.14.0"
     "@arkitektum/altinn-studio-custom-components-utils": "npm:^2.1.1"
     "@babel/core": "npm:^8.1.4"
     "@babel/preset-env": "npm:^8.1.4"

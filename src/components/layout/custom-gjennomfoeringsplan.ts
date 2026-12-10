@@ -16,28 +16,6 @@ const markup = {
 } satisfies ComponentMarkup;
 
 const defaultResourceBindings = {
-    gjennomfoeringsplan: {
-        title: "resource.gjennomfoeringsplan.title",
-        description: "resource.gjennomfoeringsplan.description"
-    },
-    planenGjelder: {
-        title: "resource.planenGjelder.title"
-    },
-    ansvarsfordeling: {
-        title: "resource.ansvarsfordeling.title"
-    },
-    versjon: {
-        title: "resource.gjennomfoeringsplannummer.title"
-    },
-    kommunensSaksnummer: {
-        title: "resource.kommunensSaksnummer.title"
-    },
-    metadataProsjektnavn: {
-        title: "resource.prosjekt.title"
-    },
-    metadataFtbId: {
-        title: "resource.ftId.title"
-    },
     tiltaksklasse: {
         title: "resource.tiltaksklasse.title",
         emptyFieldText: "resource.emptyFieldText.default"

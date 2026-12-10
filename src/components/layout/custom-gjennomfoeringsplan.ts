@@ -53,6 +53,10 @@ const defaultResourceBindings = {
         title: "resource.navn.title",
         emptyFieldText: "resource.emptyFieldText.default"
     },
+    ansvarligSoekerOrganisasjonsnummer: {
+        title: "resource.organisasjonsnummer.title",
+        emptyFieldText: "resource.emptyFieldText.default"
+    },
     ansvarligSoekerTelefonnummer: {
         title: "resource.telefonnummer.title",
         emptyFieldText: "resource.emptyFieldText.default"

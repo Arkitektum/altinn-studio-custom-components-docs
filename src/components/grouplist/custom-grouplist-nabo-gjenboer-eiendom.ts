@@ -13,6 +13,8 @@ const markup = {
 } satisfies ComponentMarkup;
 
 const defaultResourceBindings = {
+    title: "resource.naboGjenboer.title",
+    emptyFieldText: "resource.emptyFieldText.default",
     eiendomMatrikkelinformasjon: {
         title: "resource.naboeiendom.title"
     },

@@ -26,6 +26,16 @@ const defaultResourceBindings = {
     },
     tilknytningstype: {
         title: `resource.tilknytning.title`
+    },
+    skalInstallereVannklosett: {
+        title: `resource.rammebetingelser.avloep.skalInstallereVannklosett.title`,
+        trueText: `resource.trueText.default`,
+        falseText: `resource.falseText.default`
+    },
+    harUtslippstillatelse: {
+        title: `resource.rammebetingelser.avloep.harUtslippstillatelse.title`,
+        trueText: `resource.trueText.default`,
+        falseText: `resource.falseText.default`
     }
 };
 

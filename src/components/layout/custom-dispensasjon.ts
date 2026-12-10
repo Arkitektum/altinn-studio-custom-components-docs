@@ -29,6 +29,10 @@ const markup = {
 } satisfies ComponentMarkup;
 
 const defaultResourceBindings = {
+    dispensasjonssoeknadHeader: {
+        title: "resource.dispensasjonssoeknad.title",
+        annetTema: "resource.annet.title"
+    },
     dispensasjonsreferanse: {
         title: "resource.dispensasjonsreferanse.title"
     },
@@ -137,6 +141,12 @@ const defaultResourceBindings = {
     },
     paragrafnummer: {
         title: "resource.planbestemmelse.title"
+    },
+    bestemmelsesoverskrift: {
+        title: "resource.overskrift.title"
+    },
+    bestemmelsestekst: {
+        title: "resource.bestemmelsestekst.title"
     },
     stedfesting: {
         title: "resource.stedfesting.title"

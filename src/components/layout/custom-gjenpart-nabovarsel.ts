@@ -74,6 +74,10 @@ const defaultResourceBindings = {
         title: "resource.soeknadGjelder.bruk.beskrivPlanlagtFormaal.title",
         emptyFieldText: "resource.emptyFieldText.default"
     },
+    soeknadGjelderFoelgebrev: {
+        title: "resource.foelgebrev.title",
+        emptyFieldText: "resource.emptyFieldText.default"
+    },
     planerGjeldendePlan: {
         title: "resource.planer.gjeldendePlan.title"
     },
@@ -81,6 +85,15 @@ const defaultResourceBindings = {
         title: "resource.planer.gjeldendePlan.navn.title"
     },
     planerGjeldendePlanPlantype: {
+        title: "resource.typePlan.title"
+    },
+    planerAndrePlaner: {
+        title: "resource.andrePlaner.title"
+    },
+    planerAndrePlanerNavn: {
+        title: "resource.navnPaaPlan.title"
+    },
+    planerAndrePlanerPlantype: {
         title: "resource.typePlan.title"
     },
     kontaktpersonForNabovarselet: {

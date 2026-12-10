@@ -33,7 +33,7 @@ const defaultResourceBindings = {
         title: "resource.dispensasjonsreferanse.title"
     },
     metadataFtbId: {
-        title: "resource.metadata.ftbId.title"
+        title: "resource.ftId.title"
     },
     kommunensSaksnummer: {
         title: "resource.kommunensSaksnummer.title"
@@ -42,7 +42,7 @@ const defaultResourceBindings = {
         title: "resource.soeknadGjelder.title"
     },
     eiendomByggested: {
-        title: "resource.eiendomByggested.eiendom.title"
+        title: "resource.eiendomByggested.title"
     },
     adresse: {
         title: "resource.adresse.title",

@@ -10,7 +10,7 @@ const markup = {
         data: "customField.prosjekt"
     },
     resourceBindings: {
-        title: "resource.metadata.prosjekt.title",
+        title: "resource.prosjekt.title",
         emptyFieldText: "resource.emptyFieldText.default"
     }
 } satisfies ComponentMarkup;

@@ -14,7 +14,7 @@ const markup = {
 
 const defaultResourceBindings = {
     eiendomMatrikkelinformasjon: {
-        title: "resource.naboGjenboer.eiendommer.eiendom.matrikkelinformasjon.title"
+        title: "resource.naboeiendom.title"
     },
     eiendomMatrikkelinformasjonAdresse: {
         title: "resource.adresse.title",

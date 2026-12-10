@@ -26,10 +26,10 @@ const defaultResourceBindings = {
         title: "resource.naboGjenboer.title"
     },
     metadataProsjektnavn: {
-        title: "resource.metadata.prosjekt.title"
+        title: "resource.prosjekt.title"
     },
     eiendomByggested: {
-        title: "resource.eiendomByggested.eiendom.title"
+        title: "resource.eiendomByggested.title"
     },
     adresse: {
         title: "resource.adresse.title",
@@ -81,7 +81,7 @@ const defaultResourceBindings = {
         title: "resource.planer.gjeldendePlan.navn.title"
     },
     planerGjeldendePlanPlantype: {
-        title: "resource.planer.gjeldendePlan.plantype.title"
+        title: "resource.typePlan.title"
     },
     kontaktpersonForNabovarselet: {
         title: "resource.kontaktpersonForNabovarselet.title",
@@ -106,7 +106,7 @@ const defaultResourceBindings = {
         title: "resource.tiltakshaver.title"
     },
     eiendomMatrikkelinformasjon: {
-        title: "resource.naboGjenboer.eiendommer.eiendom.matrikkelinformasjon.title"
+        title: "resource.naboeiendom.title"
     },
     eiendomMatrikkelinformasjonAdresse: {
         title: "resource.adresse.title",

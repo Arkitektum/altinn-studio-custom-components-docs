@@ -33,10 +33,10 @@ const defaultResourceBindings = {
         title: "resource.kommunensSaksnummer.title"
     },
     metadataProsjektnavn: {
-        title: "resource.metadata.prosjekt.title"
+        title: "resource.prosjekt.title"
     },
     metadataFtbId: {
-        title: "resource.metadata.ftbId.title"
+        title: "resource.ftId.title"
     },
     tiltaksklasse: {
         title: "resource.tiltaksklasse.title",

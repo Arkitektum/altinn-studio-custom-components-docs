@@ -10,7 +10,7 @@ const markup = {
         data: "customTable.eiendom"
     },
     resourceBindings: {
-        title: "resource.eiendomByggested.eiendom.title"
+        title: "resource.eiendomByggested.title"
     }
 } satisfies ComponentMarkup;
 
@@ -43,7 +43,7 @@ const defaultResourceBindings = {
         title: "resource.eiendom.bygningsnummer.title",
         emptyFieldText: "resource.emptyFieldText.default"
     },
-    title: "resource.eiendomByggested.eiendom.title",
+    title: "resource.eiendomByggested.title",
     emptyFieldText: "resource.emptyFieldText.default"
 };
 

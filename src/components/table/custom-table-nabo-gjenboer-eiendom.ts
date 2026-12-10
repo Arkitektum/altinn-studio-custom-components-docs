@@ -8,7 +8,7 @@ const markup = {
         data: "customTable.naboGjenboerEiendom"
     },
     resourceBindings: {
-        title: "resource.naboGjenboer.eiendommer.eiendom.matrikkelinformasjon.title",
+        title: "resource.naboeiendom.title",
         emptyFieldText: "resource.naboGjenboer.eiendommer.eiendom.matrikkelinformasjon.emptyFieldText"
     }
 } satisfies ComponentMarkup;
@@ -42,7 +42,7 @@ const defaultResourceBindings = {
         title: "resource.eiendom.bygningsnummer.title",
         emptyFieldText: "resource.emptyFieldText.default"
     },
-    title: "resource.naboGjenboer.eiendommer.eiendom.matrikkelinformasjon.title",
+    title: "resource.naboeiendom.title",
     emptyFieldText: "resource.emptyFieldText.default"
 };
 

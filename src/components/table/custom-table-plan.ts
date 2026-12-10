@@ -14,14 +14,14 @@ const markup = {
 
 const defaultResourceBindings = {
     navn: {
-        title: `resource.planer.andrePlaner.plan.navn.title`,
+        title: `resource.navnPaaPlan.title`,
         emptyFieldText: "resource.emptyFieldText.default"
     },
     plantype: {
-        title: `resource.planer.andrePlaner.plan.plantype.title`,
+        title: `resource.typePlan.title`,
         emptyFieldText: "resource.emptyFieldText.default"
     },
-    title: "resource.planer.andrePlaner.title",
+    title: "resource.andrePlaner.title",
     emptyFieldText: "resource.emptyFieldText.default"
 };
 

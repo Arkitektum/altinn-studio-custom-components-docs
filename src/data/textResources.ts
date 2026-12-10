@@ -46,10 +46,6 @@ const textResources: TextResourceBundle = {
             value: "Svar på vilkår for midlertidig brukstillatelse"
         },
         {
-            id: "resource.utfallBesvarelse.utfallSvar.mkv.header",
-            value: "Svar på oppfølgingspunkt for midlertidig brukstillatelse"
-        },
-        {
             id: "resource.customHeader.text.title",
             value: "Custom header text"
         },
@@ -90,40 +86,8 @@ const textResources: TextResourceBundle = {
             value: "Areal som skal byggesakbehandles"
         },
         {
-            id: "resource.arbeidsplasser.title",
-            value: "Hvilke arbeidsplasser er berørt av tiltaket"
-        },
-        {
             id: "resource.arbeidsplasser.emptyFieldText",
             value: "Ingen arbeidsplasser registrert"
-        },
-        {
-            id: "resource.arbeidsplasser.arbeidsplasserKey.title",
-            value: "Arbeidsplasser"
-        },
-        {
-            id: "resource.arbeidsplasser.beroertAvTiltaket.title",
-            value: "Berørt av tiltaket"
-        },
-        {
-            id: "resource.arbeidsplasser.eksisterende.title",
-            value: "Eksisterende arbeidsplasser"
-        },
-        {
-            id: "resource.arbeidsplasser.faste.title",
-            value: "Faste arbeidsplasser"
-        },
-        {
-            id: "resource.arbeidsplasser.framtidige.title",
-            value: "Framtidige arbeidsplasser"
-        },
-        {
-            id: "resource.arbeidsplasser.midlertidige.title",
-            value: "Midlertidige arbeidsplasser"
-        },
-        {
-            id: "resource.arbeidsplasser.utleieBygg.title",
-            value: "Utleiebygg"
         },
         {
             id: "resource.customTable.data.title",

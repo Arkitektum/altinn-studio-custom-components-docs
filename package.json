@@ -41,6 +41,6 @@
     },
     "dependencies": {
         "@arkitektum/altinn-studio-custom-components": "^17.14.14",
-        "@arkitektum/altinn-studio-custom-components-utils": "^2.1.1"
+        "@arkitektum/altinn-studio-custom-components-utils": "^2.1.2"
     }
 }

@@ -12,6 +12,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@arkitektum/altinn-studio-custom-components-utils@npm:^2.1.2":
+  version: 2.1.2
+  resolution: "@arkitektum/altinn-studio-custom-components-utils@npm:2.1.2"
+  checksum: 10c0/a65dea10983d9270425441477c8f5221f28f97df317de82665cb4b153dbe02983439a225682f4f30ee202cf15803db37ec40eff75bac1ea066f03eaba74d7ae1
+  languageName: node
+  linkType: hard
+
 "@arkitektum/altinn-studio-custom-components@npm:^17.14.14":
   version: 17.14.14
   resolution: "@arkitektum/altinn-studio-custom-components@npm:17.14.14"
@@ -3755,7 +3762,7 @@ __metadata:
   resolution: "altinn-studio-custom-components-docs@workspace:."
   dependencies:
     "@arkitektum/altinn-studio-custom-components": "npm:^17.14.14"
-    "@arkitektum/altinn-studio-custom-components-utils": "npm:^2.1.1"
+    "@arkitektum/altinn-studio-custom-components-utils": "npm:^2.1.2"
     "@babel/core": "npm:^8.1.5"
     "@babel/preset-env": "npm:^8.1.5"
     "@babel/preset-typescript": "npm:^8.1.5"

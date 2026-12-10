@@ -28,7 +28,6 @@ const defaultResourceBindings = {
     vedleggsliste: {
         title: "resource.vedlegg.title"
     },
-    title: "resource.utfallBesvarelse.utfallSvar.title",
     emptyFieldText: "resource.emptyFieldText.default"
 };
 

@@ -5,7 +5,6 @@ const markup = {
     type: "Custom",
     tagName: "custom-endring-av-rolle-i-byggesaken",
     dataModelBindings: {
-        eiendomByggested: "customLayout.endringAvRolleIByggesaken.eiendomByggested",
         endringMeldtAv: "customLayout.endringAvRolleIByggesaken.endringMeldtAv",
         gjelderFraDato: "customLayout.endringAvRolleIByggesaken.gjelderFraDato",
         kommunensSaksnummer: "customLayout.endringAvRolleIByggesaken.kommunensSaksnummer",
@@ -27,37 +26,6 @@ const defaultResourceBindings = {
     soeknadGjelderHeader: {
         title: "resource.soeknadGjelder.title"
     },
-    eiendomByggested: {
-        title: "resource.eiendomByggested.eiendom.title"
-    },
-    adresse: {
-        title: "resource.adresse.title",
-        emptyFieldText: "resource.emptyFieldText.address"
-    },
-    eiendomsidentifikasjonGaardsnummer: {
-        title: "resource.eiendom.gaardsnummer.title",
-        emptyFieldText: "resource.emptyFieldText.default"
-    },
-    eiendomsidentifikasjonBruksnummer: {
-        title: "resource.eiendom.bruksnummer.title",
-        emptyFieldText: "resource.emptyFieldText.default"
-    },
-    eiendomsidentifikasjonSeksjonsnummer: {
-        title: "resource.eiendom.seksjonsnummer.title",
-        emptyFieldText: "resource.emptyFieldText.default"
-    },
-    eiendomsidentifikasjonFestenummer: {
-        title: "resource.eiendom.festenummer.title",
-        emptyFieldText: "resource.emptyFieldText.default"
-    },
-    bolignummer: {
-        title: "resource.eiendom.bolignummer.title",
-        emptyFieldText: "resource.emptyFieldText.default"
-    },
-    bygningsnummer: {
-        title: "resource.eiendom.bygningsnummer.title",
-        emptyFieldText: "resource.emptyFieldText.default"
-    },
     soeknadGjelderType: {
         title: "resource.soeknadGjelder.type.kode.kodebeskrivelse",
         emptyFieldText: "resource.emptyFieldText.default"
@@ -70,11 +38,11 @@ const defaultResourceBindings = {
         title: "resource.rolleendringer.title"
     },
     rolleendringAktoertype: {
-        title: "resource.rolleendringer.rolleendring.aktoertype.title",
+        title: "resource.rolle.title",
         emptyFieldText: "resource.emptyFieldText.default"
     },
     rolleendringAktoerendring: {
-        title: "resource.rolleendringer.rolleendring.aktoerendring.title",
+        title: "resource.endring.title",
         emptyFieldText: "resource.emptyFieldText.default"
     },
     rolleendringAktoerNavn: {
@@ -84,11 +52,6 @@ const defaultResourceBindings = {
     rolleendringAktoerOrganisasjonsnummer: {
         title: "resource.organisasjonsnummer.title",
         emptyFieldText: "resource.emptyFieldText.default"
-    },
-    rolleendringErRolleendringErklaert: {
-        title: "resource.rolleendringer.rolleendring.erRolleendringErklaert.title",
-        trueText: "resource.trueText.default",
-        falseText: "resource.falseText.default"
     },
     endringMeldtAv: {
         title: "resource.endringMeldtAv.title"

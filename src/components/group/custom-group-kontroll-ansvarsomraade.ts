@@ -27,8 +27,7 @@ const defaultResourceBindings = {
     erAnsvarsomraadetAvsluttet: {
         title: "resource.erAnsvarsomraadetAvsluttet.title",
         trueText: "resource.trueText.default",
-        falseText: "resource.falseText.default",
-        defaultText: "resource.emptyFieldText.default"
+        falseText: "resource.falseText.default"
     },
     ansvarsomraade: {
         title: "resource.ansvarsomraade.title",

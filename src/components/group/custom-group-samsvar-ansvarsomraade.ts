@@ -27,8 +27,7 @@ const defaultResourceBindings = {
     erAnsvarsomraadetAvsluttet: {
         title: "resource.erAnsvarsomraadetAvsluttet.title",
         trueText: "resource.trueText.default",
-        falseText: "resource.falseText.default",
-        defaultText: "resource.emptyFieldText.default"
+        falseText: "resource.falseText.default"
     },
     avdekketArbeider: {
         title: "resource.avdekketArbeider.title",
@@ -73,8 +72,7 @@ const defaultResourceBindings = {
     tilstrekkeligSikkerhet: {
         title: "resource.tilstrekkeligSikkerhet.title",
         trueText: "resource.trueText.default",
-        falseText: "resource.falseText.default",
-        defaultText: "resource.emptyFieldText.default"
+        falseText: "resource.falseText.default"
     },
     arbeidGjenstaaendeInnenfor: {
         title: "resource.gjenstaaendeArbeider.gjenstaaendeInnenfor.title",

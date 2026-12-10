@@ -14,8 +14,7 @@ const markup = {
 const defaultResourceBindings = {
     emptyFieldText: "resource.emptyFieldText.default",
     trueText: "resource.trueText.default",
-    falseText: "resource.falseText.default",
-    defaultText: "resource.emptyFieldText.default"
+    falseText: "resource.falseText.default"
 };
 
 export default { markup, defaultResourceBindings } satisfies ComponentExample;

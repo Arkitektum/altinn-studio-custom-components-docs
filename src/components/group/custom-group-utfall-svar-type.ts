@@ -18,7 +18,6 @@ const markup = {
 } satisfies ComponentMarkup;
 
 const defaultResourceBindings = {
-    emptyFieldText: "resource.emptyFieldText.default",
     kommentar: {
         title: `resource.kommentar.title`
     },

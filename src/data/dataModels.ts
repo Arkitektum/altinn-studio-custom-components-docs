@@ -1523,24 +1523,6 @@ const dataModels: DataModel[] = [
                 ]
             },
             tiltakshaver: {
-                partstype: {
-                    kodeverdi: "Foretak",
-                    kodebeskrivelse: "Foretak"
-                },
-                foedselsnummer: null,
-                organisasjonsnummer: "910748548",
-                navn: "BLOMSTERDALEN OG ØVRE SNERTINGDAL",
-                adresse: {
-                    adresselinje1: "Bøgata 16",
-                    adresselinje2: null,
-                    adresselinje3: null,
-                    postnr: "3802",
-                    poststed: "Bø i Telemark",
-                    landkode: "NO"
-                },
-                telefonnummer: "111223344",
-                mobilnummer: "12034043",
-                epost: "test2@arkitektum.no",
                 kontaktperson: {
                     navn: "Test Person",
                     telefonnummer: "111223344",

@@ -32,7 +32,8 @@ Set up and run the site as described in the [README](./README.md). For how the s
 6. Run `yarn test`. The tests in `src/components/` check that:
     - every component the package ships (`customElementTagNames` from the utils package) has an example, or is listed with its reason in `src/components/componentsWithoutExamples.ts`,
     - each example binds exactly the `dataModelBindings` keys its component reads, as listed in the components package's `dataModelBindingKeys.json`,
-    - every `resource.` id an example names exists in `src/data/textResources.ts` or in the components package's `resource.nb.json`.
+    - every `resource.` id an example names exists in `src/data/textResources.ts` or in the components package's `resource.nb.json`,
+    - every `resourceBindings` key an example names is one its component reads, and its `defaultResourceBindings` list exactly the component's defaults, as listed in the components package's `resourceBindingDefaults.json`.
 
 7. Verify with `yarn start` that the example renders, and open its "Prøv selv" panel to check the fields make sense.
 

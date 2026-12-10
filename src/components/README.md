@@ -24,3 +24,4 @@ The component examples the gallery shows, one file per custom component, in a fo
 - `index.test.ts`: every tag name in the utils package's `customElementTagNames` has an example or is listed in `componentsWithoutExamples.ts`.
 - `dataModelBindings.test.ts`: each example binds exactly the `dataModelBindings` keys its component reads, according to the package's `dataModelBindingKeys.json`.
 - `resourceBindings.test.ts`: every resource id an example names exists in `src/data/textResources.ts` or in the package's own text resources.
+- `resourceBindingDefaults.test.ts`: every `resourceBindings` key an example names is one its component reads, and its `defaultResourceBindings` list exactly the component's defaults, according to the package's `resourceBindingDefaults.json`.

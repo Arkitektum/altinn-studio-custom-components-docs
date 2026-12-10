@@ -34,7 +34,8 @@ for (const key of arbeidsplasserBeroertKeys) {
     defaultResourceBindings[key] = {
         title: `resource.arbeidsplasser.${key}.title`,
         trueText: `resource.trueText.default`,
-        falseText: `resource.falseText.default`
+        falseText: `resource.falseText.default`,
+        defaultText: "resource.emptyFieldText.default"
     };
 }
 

@@ -25,7 +25,10 @@ const defaultResourceBindings = {
         title: `resource.tema.title`
     },
     utfallSvarStatus: {
-        title: `resource.status.title`
+        title: `resource.status.title`,
+        status: `resource.utfallBesvarelse.utfallSvar.status`,
+        erUtfallBesvaresSenere: `resource.utfallBesvarelse.utfallSvar.erUtfallBesvaresSenere`,
+        erUtfallBesvart: `resource.utfallBesvarelse.utfallSvar.erUtfallBesvart`
     },
     vedleggsliste: {
         title: `resource.vedlegg.title`

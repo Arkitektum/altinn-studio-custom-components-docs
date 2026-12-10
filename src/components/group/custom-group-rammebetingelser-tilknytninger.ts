@@ -49,6 +49,16 @@ const defaultResourceBindings = {
     avloepTilknytningstype: {
         title: "resource.tilknytning.title"
     },
+    avloepSkalInstallereVannklosett: {
+        title: "resource.rammebetingelser.avloep.skalInstallereVannklosett.title",
+        trueText: "resource.trueText.default",
+        falseText: "resource.falseText.default"
+    },
+    avloepHarUtslippstillatelse: {
+        title: "resource.rammebetingelser.avloep.harUtslippstillatelse.title",
+        trueText: "resource.trueText.default",
+        falseText: "resource.falseText.default"
+    },
     overvann: {
         title: "resource.overvann.title",
         emptyFieldText: "resource.emptyFieldText.default"

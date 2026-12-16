@@ -17,14 +17,14 @@ const defaultResourceBindings = {
     endringAvRolleIByggesaken: {
         title: "resource.endringAvRolleIByggesaken.title"
     },
+    subheader: {
+        title: "resource.etterSak10Byggesakforskriften12-6.title"
+    },
     kommunensSaksnummer: {
         title: "resource.kommunensSaksnummer.title"
     },
     gjelderFraDato: {
         title: "resource.endringAvRolleIByggesaken.gjelderFraDato.title"
-    },
-    soeknadGjelderHeader: {
-        title: "resource.soeknadGjelder.title"
     },
     soeknadGjelderType: {
         title: "resource.soeknadGjelder.type.kode.kodebeskrivelse",
@@ -85,6 +85,10 @@ const defaultResourceBindings = {
     endringMeldtAvKontaktpersonEpost: {
         title: "resource.epostadresse.title",
         emptyFieldText: "resource.emptyFieldText.default"
+    },
+    erklaering: {
+        title: "resource.erklaering.title",
+        description: "resource.endringAvRolleIByggesaken.erklaering.description"
     }
 };
 

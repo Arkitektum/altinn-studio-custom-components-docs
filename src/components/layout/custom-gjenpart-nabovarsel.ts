@@ -82,7 +82,7 @@ const defaultResourceBindings = {
         title: "resource.planer.gjeldendePlan.title"
     },
     planerGjeldendePlanNavn: {
-        title: "resource.planer.gjeldendePlan.navn.title"
+        title: "resource.navnPaaPlan.title"
     },
     planerGjeldendePlanPlantype: {
         title: "resource.typePlan.title"

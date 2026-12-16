@@ -82,6 +82,42 @@ const defaultResourceBindings = {
     tiltakstyperKode: {
         title: "resource.tiltakstyper.type.kode.title"
     },
+    ansvarligSoeker: {
+        title: "resource.ansvarligSoeker.title"
+    },
+    ansvarligSoekerNavn: {
+        title: "resource.navn.title",
+        emptyFieldText: "resource.emptyFieldText.default"
+    },
+    ansvarligSoekerTelefonnummer: {
+        title: "resource.telefonnummer.title",
+        emptyFieldText: "resource.emptyFieldText.default"
+    },
+    ansvarligSoekerEpost: {
+        title: "resource.epostadresse.title",
+        emptyFieldText: "resource.emptyFieldText.default"
+    },
+    ansvarligSoekerAdresse: {
+        title: "resource.adresse.title"
+    },
+    ansvarligSoekerKontaktperson: {
+        title: "resource.kontaktpersonForAnsvarligSoeker.title"
+    },
+    ansvarligSoekerKontaktpersonNavn: {
+        title: "resource.navn.title",
+        emptyFieldText: "resource.emptyFieldText.default"
+    },
+    ansvarligSoekerKontaktpersonTelefonnummer: {
+        title: "resource.telefonnummer.title",
+        emptyFieldText: "resource.emptyFieldText.default"
+    },
+    ansvarligSoekerKontaktpersonEpost: {
+        title: "resource.epostadresse.title",
+        emptyFieldText: "resource.emptyFieldText.default"
+    },
+    ansvarligSoekerKontaktpersonAdresse: {
+        title: "resource.adresse.title"
+    },
     tiltakshaver: {
         title: "resource.tiltakshaver.title"
     },

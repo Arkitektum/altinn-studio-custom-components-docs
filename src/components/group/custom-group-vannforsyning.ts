@@ -18,7 +18,7 @@ const defaultResourceBindings = {
         title: `resource.beskrivelse.title`
     },
     harTinglystErklaering: {
-        title: `resource.rammebetingelser.vannforsyning.harTinglystErklaering.title`,
+        title: `resource.foreliggerRettighetVedTinglystErklaering.title`,
         trueText: `resource.trueText.default`,
         falseText: `resource.falseText.default`
     },

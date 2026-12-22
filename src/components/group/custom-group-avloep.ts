@@ -15,7 +15,7 @@ const defaultResourceBindings = {
     title: "resource.avloep.title",
     emptyFieldText: "resource.emptyFieldText.default",
     harTinglystErklaering: {
-        title: `resource.rammebetingelser.avloep.harTinglystErklaering.title`,
+        title: `resource.foreliggerRettighetVedTinglystErklaering.title`,
         trueText: `resource.trueText.default`,
         falseText: `resource.falseText.default`
     },

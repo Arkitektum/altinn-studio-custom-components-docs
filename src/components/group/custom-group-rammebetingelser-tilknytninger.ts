@@ -37,7 +37,7 @@ const defaultResourceBindings = {
         emptyFieldText: "resource.emptyFieldText.default"
     },
     avloepHarTinglystErklaering: {
-        title: "resource.rammebetingelser.avloep.harTinglystErklaering.title",
+        title: "resource.foreliggerRettighetVedTinglystErklaering.title",
         trueText: "resource.trueText.default",
         falseText: "resource.falseText.default"
     },
@@ -81,7 +81,7 @@ const defaultResourceBindings = {
         title: "resource.beskrivelse.title"
     },
     vannforsyningHarTinglystErklaering: {
-        title: "resource.rammebetingelser.vannforsyning.harTinglystErklaering.title",
+        title: "resource.foreliggerRettighetVedTinglystErklaering.title",
         trueText: "resource.trueText.default",
         falseText: "resource.falseText.default"
     },

@@ -20,27 +20,27 @@ const defaultResourceBindings = {
         emptyFieldText: "resource.emptyFieldText.address"
     },
     eiendomsidentifikasjonGaardsnummer: {
-        title: "resource.eiendom.gaardsnummer.title",
+        title: "resource.gaards-nummer.title",
         emptyFieldText: "resource.emptyFieldText.default"
     },
     eiendomsidentifikasjonBruksnummer: {
-        title: "resource.eiendom.bruksnummer.title",
+        title: "resource.bruks-nummer.title",
         emptyFieldText: "resource.emptyFieldText.default"
     },
     eiendomsidentifikasjonSeksjonsnummer: {
-        title: "resource.eiendom.seksjonsnummer.title",
+        title: "resource.seksjons-nummer.title",
         emptyFieldText: "resource.emptyFieldText.default"
     },
     eiendomsidentifikasjonFestenummer: {
-        title: "resource.eiendom.festenummer.title",
+        title: "resource.feste-nummer.title",
         emptyFieldText: "resource.emptyFieldText.default"
     },
     bolignummer: {
-        title: "resource.eiendom.bolignummer.title",
+        title: "resource.bruksenhets-nummer.title",
         emptyFieldText: "resource.emptyFieldText.default"
     },
     bygningsnummer: {
-        title: "resource.eiendom.bygningsnummer.title",
+        title: "resource.bygnings-nummer.title",
         emptyFieldText: "resource.emptyFieldText.default"
     },
     title: "resource.eiendomByggested.title",

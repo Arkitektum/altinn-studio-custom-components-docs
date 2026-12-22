@@ -41,7 +41,7 @@
         "webpack-dev-server": "^6.3.0"
     },
     "dependencies": {
-        "@arkitektum/altinn-studio-custom-components": "^17.18.0",
+        "@arkitektum/altinn-studio-custom-components": "^17.18.11",
         "@arkitektum/altinn-studio-custom-components-utils": "^2.1.2"
     }
 }
